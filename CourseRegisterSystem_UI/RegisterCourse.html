@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Registration</title>
+  <link rel="stylesheet" href="RegisterCourse.css">
+</head>
+<body>
+
+  <!-- Yellow heading outside the form -->
+  <h2 style="color: yellow; margin-top: 100px;" class="title">Kickstart with an exciting course</h2>
+
+  <!-- White form box -->
+  <div class="container">
+    <form action="http://localhost:8081/registerCourse" method="post">
+      <label for="name">Enter your name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Enter your emailId:</label>
+      <input type="email" id="email" name="emailId" required>
+
+      <label for="course">Choose a Course:</label>
+      <select id="course" name="course">
+        <option value="java">Java Essentials</option>
+        <option value="springboot">Spring Boot</option>
+        <option value="sql">SQL Basics</option>
+        <option value="web">Web Development</option>
+        <option value="J2EE">J2EE</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
